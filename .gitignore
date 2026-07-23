@@ -1,0 +1,43 @@
+# =====================
+# Environment Variables & Secrets
+# =====================
+.env
+.env.*
+*.env
+!.env.example
+
+# =====================
+# Databases
+# =====================
+*.db
+*.sqlite3
+*.sqlite3-journal
+feedback.db
+
+# =====================
+# Python Core
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# =====================
+# Virtual Environments & Build Output
+# =====================
+.venv/
+venv/
+env/
+dist/
+build/
+*.egg-info/
+
+# =====================
+# System & Editor Files
+# =====================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
